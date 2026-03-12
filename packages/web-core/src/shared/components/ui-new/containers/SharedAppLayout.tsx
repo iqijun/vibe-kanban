@@ -115,7 +115,7 @@ export function SharedAppLayout() {
     isLoading,
     updateMany: updateManyProjects,
   } = useShape(PROJECTS_SHAPE, projectParams, {
-    enabled: isSignedIn && !!selectedOrgId,
+    enabled: false,
     mutation: PROJECT_MUTATION,
   });
   const sortedProjects = useMemo(

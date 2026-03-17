@@ -86,6 +86,9 @@ vibe-kanban-cloud/
 .jj
 .sisyphus/
 
+# Git worktrees
+.worktrees/
+
 # Vite temp files
 *.timestamp-*.mjs
 
